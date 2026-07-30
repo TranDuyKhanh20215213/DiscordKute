@@ -1,70 +1,167 @@
 """
 ReAct Engine Implementation
 Handles the Thought -> Action -> Observation -> Final Answer loop with Guardrails & Tools.
+Integrated tools: RAG, Schedule, History, Summarizer
 """
 
 import os
 import re
 import json
-import urllib.request
 from typing import Dict, Any
+from datetime import datetime
 
+from python_agent.core.gemini_client import call_gemini
 from python_agent.prompts.system_prompt import SYSTEM_PERSONA, REACT_AGENT_INSTRUCTION
+from python_agent.prompts.top_question_prompt import get_top_question_prompt
+from python_agent.prompts.bulletin_prompt import get_bulletin_prompt
 from python_agent.guardrails.input_guardrails import InputGuardrail
 from python_agent.guardrails.output_guardrails import OutputGuardrail
+from python_agent.guardrails.prompt_injection import sanitize_untrusted_block
 from python_agent.tools.rag_tool import RAGTool
-from python_agent.tools.bulletin_tool import BulletinTool
-from python_agent.tools.top_questions_tool import TopQuestionsTool
+from python_agent.tools.schedule_tool import ScheduleTool
+from python_agent.tools.history_tool import HistoryTool
+from python_agent.tools.summarizer_tool import SummarizerTool
 
 class ReActAgent:
     def __init__(self, data_dir: str = "data"):
+        self.data_dir = data_dir
         self.rag_tool = RAGTool(data_dir=data_dir)
-        self.bulletin_tool = BulletinTool()
-        self.top_questions_tool = TopQuestionsTool()
+        self.schedule_tool = ScheduleTool(data_dir=data_dir)
+        self.history_tool = HistoryTool(data_dir=data_dir)
+        self.summarizer_tool = SummarizerTool(data_dir=data_dir)
         self.api_key = os.environ.get("GEMINI_API_KEY")
 
     def _call_llm(self, prompt: str, stop_sequences: list = None) -> str:
-        if not self.api_key:
-            return ""
-        
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={self.api_key}"
-        
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "temperature": 0.2
-            }
-        }
-        if stop_sequences:
-            payload["generationConfig"]["stopSequences"] = stop_sequences
-
-        try:
-            req = urllib.request.Request(
-                url,
-                data=json.dumps(payload).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-                method="POST"
-            )
-            with urllib.request.urlopen(req, timeout=15) as response:
-                res_data = json.loads(response.read().decode("utf-8"))
-                if "candidates" in res_data and len(res_data["candidates"]) > 0:
-                    return res_data["candidates"][0]["content"]["parts"][0]["text"]
-                return ""
-        except Exception as e:
-            print(f"[LLM Error] {e}")
-            return ""
+        return call_gemini(
+            prompt,
+            api_key=self.api_key,
+            temperature=0.2,
+            stop_sequences=stop_sequences,
+        )
 
     def _heuristic_fallback(self, query: str) -> str:
         """
         Fallback logic when LLM is unavailable.
         """
-        if "bản tin" in query or "lịch học" in query or "thời khóa biểu" in query:
-            return self.bulletin_tool.get_daily_bulletin()
-        elif "top câu hỏi" in query or "top 5" in query or "câu hỏi thường gặp" in query:
-            return self.top_questions_tool.get_top_questions()
+        query_lower = query.lower()
+
+        # /bulletin command
+        if any(keyword in query_lower for keyword in ["bản tin", "bulletin", "lịch học", "thời khóa biểu", "hoạt động hôm nay"]):
+            return self._handle_bulletin_command()
+
+        # /top-question command
+        elif any(keyword in query_lower for keyword in ["top câu hỏi", "top 5", "top question", "câu hỏi hay nhất"]):
+            return self._handle_top_question_command()
+
+        # Default: search handbook
         else:
             rag_data = self.rag_tool.search_handbook(query)
             return f"✨ **Trợ lý Kute Xin Trả Lời Học Viên** ✨\n\n{rag_data}"
+
+    def _handle_top_question_command(self) -> str:
+        """
+        Handle /top-question command
+        Get top questions from chat history and generate suggestions
+        """
+        try:
+            top_questions = self.rag_tool.get_top_questions(limit=5)
+
+            if not top_questions:
+                return "📭 Chưa có câu hỏi nào trong lịch sử chat. Hãy đặt câu hỏi để giúp cộng đồng học tập!"
+
+            # Generate prompt for formatting
+            prompt = get_top_question_prompt(top_questions)
+
+            # Call LLM to format questions nicely
+            if self.api_key:
+                response = self._call_llm(prompt)
+                if response:
+                    return response
+
+            # Fallback: simple formatting
+            return self.rag_tool.format_top_questions_for_bulletin(limit=5)
+
+        except Exception as e:
+            print(f"[Top Question Error] {e}")
+            return f"❌ Lỗi khi lấy câu hỏi top: {str(e)}"
+
+    def _handle_schedule_command(self) -> str:
+        """
+        Handle /lichhoc command
+        Show this week's Workshop / Office Hours / Mentor Duty schedule
+        """
+        try:
+            return self.schedule_tool.format_week_bulletin_section()
+        except Exception as e:
+            print(f"[Schedule Error] {e}")
+            return f"❌ Lỗi khi lấy lịch học: {str(e)}"
+
+    def _route_known_command(self, query: str):
+        """
+        Directly route exact slash-command strings to their handler,
+        bypassing the LLM ReAct loop entirely for reliability.
+        Returns None if the query doesn't match a known command
+        (falls through to normal chat/ReAct handling).
+        """
+        normalized = query.strip().lower().lstrip("/")
+
+        if normalized in ("top-question", "top question", "top_question"):
+            return self._handle_top_question_command()
+
+        if normalized in ("daily-bulletin", "bulletin", "daily_bulletin"):
+            return self._handle_bulletin_command()
+
+        if normalized == "lichhoc":
+            return self._handle_schedule_command()
+
+        return None
+
+    def _handle_bulletin_command(self) -> str:
+        """
+        Handle /bulletin command
+        Generate daily bulletin with today's schedule and yesterday's summary
+        """
+        try:
+            # Get today's events
+            today_events_dict = self.schedule_tool.get_today_events()
+            today_events_str = self.schedule_tool.format_today_bulletin_section()
+
+            # Get yesterday's discussion summary
+            yesterday = (datetime.now()).strftime("%Y-%m-%d")
+            discussion_summary = self.summarizer_tool.get_summary_by_date(yesterday)
+
+            # Get yesterday's messages context
+            yesterday_history = self.history_tool.format_yesterday_summary()
+
+            # Build prompt for bulletin
+            prompt = get_bulletin_prompt(
+                today_events=today_events_str,
+                yesterday_summary=yesterday_history,
+                discussion_summary=discussion_summary,
+                discussion_history=yesterday_history
+            )
+
+            # Call LLM to generate bulletin
+            if self.api_key:
+                response = self._call_llm(prompt)
+                if response:
+                    return response
+
+            # Fallback: simple bulletin
+            fallback = f"""
+📰 **Bản Tin Hôm Nay** ({datetime.now().strftime("%d/%m/%Y")})
+
+{today_events_str}
+
+{yesterday_history}
+
+💪 Tinh thần AI20K forever! 🚀
+"""
+            return fallback
+
+        except Exception as e:
+            print(f"[Bulletin Error] {e}")
+            return f"❌ Lỗi khi tạo bản tin: {str(e)}"
 
     def process_message(self, user_message: str) -> str:
         """
@@ -74,6 +171,13 @@ class ReActAgent:
         is_valid, cleaned_input_or_err = InputGuardrail.validate(user_message)
         if not is_valid:
             return cleaned_input_or_err
+
+        # Step 1.5: Direct routing for known slash commands (e.g. /top-question,
+        # /daily-bulletin, /lichhoc). Bypasses the LLM ReAct loop for reliability -
+        # works even without a configured GEMINI_API_KEY.
+        direct_response = self._route_known_command(cleaned_input_or_err)
+        if direct_response is not None:
+            return OutputGuardrail.post_process(direct_response)
 
         if not self.api_key:
             # Fallback to heuristic if no API key is provided
@@ -100,21 +204,58 @@ class ReActAgent:
             # Extract Action and Action Input
             action_match = re.search(r"Action:\s*(.*)", response)
             action_input_match = re.search(r"Action Input:\s*(.*)", response)
-            
+
             if action_match:
                 action = action_match.group(1).strip()
                 action_input = action_input_match.group(1).strip() if action_input_match else ""
-                
+
                 observation = ""
-                if action == "get_daily_bulletin":
-                    observation = self.bulletin_tool.get_daily_bulletin()
-                elif action == "get_top_questions":
-                    observation = self.top_questions_tool.get_top_questions()
+
+                # Tool: Bulletin (Daily bulletin)
+                if action in ["bulletin", "get_daily_bulletin"]:
+                    observation = self._handle_bulletin_command()
+
+                # Tool: Top Questions
+                elif action in ["top_question", "get_top_questions"]:
+                    observation = self._handle_top_question_command()
+
+                # Tool: RAG (Search handbook)
                 elif action == "search_handbook":
                     observation = self.rag_tool.search_handbook(action_input)
+
+                # Tool: Schedule (Get events)
+                elif action == "get_schedule":
+                    today_events = self.schedule_tool.get_today_events()
+                    observation = today_events.get("summary", "Lỗi lấy lịch")
+
+                # Tool: History (Get chat history)
+                elif action == "get_history":
+                    recent = self.history_tool.get_recent_messages(limit=10)
+                    if recent:
+                        raw_history = "\n".join([
+                            f"- {m['sender']}: {m['content'][:80]}"
+                            for m in recent
+                        ])
+                        # Raw student-authored content — wrap as untrusted
+                        # data before it re-enters the reasoning prompt.
+                        observation = "Những tin nhắn gần đây:\n" + sanitize_untrusted_block(
+                            raw_history, label="TIN NHẮN HỌC VIÊN"
+                        )
+                    else:
+                        observation = "Không có tin nhắn gần đây"
+
+                # Tool: Summarizer (Get discussion summary)
+                elif action == "summarize_discussions":
+                    target_date = action_input or datetime.now().strftime("%Y-%m-%d")
+                    summary = self.summarizer_tool.get_summary_by_date(target_date)
+                    if summary:
+                        observation = json.dumps(summary, ensure_ascii=False, indent=2)
+                    else:
+                        observation = f"Không tìm thấy summary cho ngày {target_date}"
+
                 else:
-                    observation = f"Công cụ '{action}' không hợp lệ."
-                
+                    observation = f"Công cụ '{action}' không hợp lệ. Các công cụ hợp lệ: bulletin, top_question, search_handbook, get_schedule, get_history, summarize_discussions"
+
                 prompt += f"\nObservation: {observation}\n"
             else:
                 # If format is broken, break the loop and try to get a final answer

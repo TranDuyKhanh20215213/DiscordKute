@@ -128,6 +128,7 @@ export function App() {
                   commands={SLASH_COMMANDS}
                   showSlashMenu={showSlashMenu}
                   setShowSlashMenu={setShowSlashMenu}
+                  members={DISCORD_MEMBERS}
                   onSendMessage={(txt) => handleSendMessage(txt, CURRENT_USER)}
                   onExecuteCommand={(cmd) => handleExecuteCommand(cmd, CURRENT_USER)}
                 />

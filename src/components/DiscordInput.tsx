@@ -7,7 +7,9 @@ import {
   Send,
   Sparkles,
 } from 'lucide-react';
-import { SlashCommand } from '../types';
+import { SlashCommand, DiscordUser } from '../types';
+import { SlashCommandMenu } from './SlashCommandMenu';
+import { MentionMenu } from './MentionMenu';
 
 interface DiscordInputProps {
   onSendMessage: (text: string) => void;
@@ -16,6 +18,7 @@ interface DiscordInputProps {
   channelName: string;
   showSlashMenu: boolean;
   setShowSlashMenu: (show: boolean) => void;
+  members?: DiscordUser[];
 }
 
 export const DiscordInput: React.FC<DiscordInputProps> = ({
@@ -25,10 +28,19 @@ export const DiscordInput: React.FC<DiscordInputProps> = ({
   channelName,
   showSlashMenu,
   setShowSlashMenu,
+  members = [],
 }) => {
   const [inputText, setInputText] = useState('');
+  const [showMentionMenu, setShowMentionMenu] = useState(false);
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    // Close menus on Escape
+    if (e.key === 'Escape') {
+      setShowSlashMenu(false);
+      setShowMentionMenu(false);
+      return;
+    }
+
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
       if (!inputText.trim()) return;
@@ -42,21 +54,72 @@ export const DiscordInput: React.FC<DiscordInputProps> = ({
       }
       setInputText('');
       setShowSlashMenu(false);
+      setShowMentionMenu(false);
     }
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const val = e.target.value;
     setInputText(val);
-    if (val === '/') {
+
+    // Detect "/" for slash commands
+    if (val.endsWith('/')) {
       setShowSlashMenu(true);
-    } else if (!val.startsWith('/')) {
+      setShowMentionMenu(false);
+    } else if (val === '/') {
+      setShowSlashMenu(true);
+    } else if (!val.includes('/')) {
       setShowSlashMenu(false);
     }
+
+    // Detect "@" for mentions
+    const lastWord = val.split(/\s/).pop() || '';
+    if (lastWord.startsWith('@')) {
+      setShowMentionMenu(true);
+      setShowSlashMenu(false);
+    } else if (val.endsWith(' ')) {
+      setShowMentionMenu(false);
+    }
+  };
+
+  const handleSelectCommand = (cmd: SlashCommand) => {
+    const newText = `/${cmd.command} `;
+    setInputText(newText);
+    setShowSlashMenu(false);
+  };
+
+  const handleSelectMember = (member: DiscordUser) => {
+    // Replace @word with @username
+    const words = inputText.split(/\s/);
+    const lastWord = words[words.length - 1];
+    if (lastWord.startsWith('@')) {
+      words[words.length - 1] = `@${member.username || member.name.split(' ').pop()} `;
+      const newText = words.join(' ');
+      setInputText(newText);
+    }
+    setShowMentionMenu(false);
   };
 
   return (
     <div className="px-4 pb-4 pt-1 bg-[#313338] relative flex flex-col gap-2 flex-shrink-0">
+      {/* Slash Command Menu Popup */}
+      {showSlashMenu && (
+        <SlashCommandMenu
+          commands={commands}
+          onSelectCommand={handleSelectCommand}
+          onClose={() => setShowSlashMenu(false)}
+        />
+      )}
+
+      {/* Mention Menu Popup */}
+      {showMentionMenu && members.length > 0 && (
+        <MentionMenu
+          members={members}
+          onSelectMember={handleSelectMember}
+          onClose={() => setShowMentionMenu(false)}
+        />
+      )}
+
       {/* Quick Action Chips / Shortcuts */}
       <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar text-xs">
         <span className="text-[#949ba4] font-bold text-[11px] flex items-center gap-1 flex-shrink-0 pr-1">
@@ -90,7 +153,7 @@ export const DiscordInput: React.FC<DiscordInputProps> = ({
           value={inputText}
           onChange={handleChange}
           onKeyDown={handleKeyDown}
-          placeholder={`Nhắn #${channelName} (Gõ / để chọn lệnh Trợ lý Kute)...`}
+          placeholder={`Nhắn #${channelName} (@Trợ lý Kute hoặc Gõ / để chọn lệnh)...`}
           className="flex-1 bg-transparent text-sm text-white placeholder-[#80848e] outline-none"
         />
 

@@ -1,0 +1,610 @@
+{
+  "cohort": "Cohort 3",
+  "period": {
+    "start": "2026-07-20",
+    "end": "2026-09-05",
+    "batchStartDate": "2026-07-23"
+  },
+  "timezone": "Asia/Ho_Chi_Minh",
+  "description": "Cohort 3 Schedule (20/07 - 05/09/2026) | Batch officially starts 23/07",
+  "activities": [
+    {
+      "date": "2026-07-21",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Đã dựa chính thức - Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-29",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-30",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-04",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-05",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-06",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-07",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-08",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-11",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-15",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-22",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        },
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Office Hours",
+          "time": "20:30-21:00",
+          "startTime": "20:30",
+          "endTime": "21:00",
+          "duration": 30,
+          "color": "#2ecc71"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "day": "T7",
+      "dayNumber": 7,
+      "events": [
+        {
+          "type": "Workshop",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "day": "T3",
+      "dayNumber": 3,
+      "events": [
+        {
+          "type": "Mentor Duty",
+          "time": "20:30-22:00",
+          "startTime": "20:30",
+          "endTime": "22:00",
+          "duration": 90,
+          "color": "#5865F2"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "day": "T4",
+      "dayNumber": 4,
+      "events": [
+        {
+          "type": "Demo Day",
+          "time": "All day",
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "duration": 1440,
+          "color": "#ff9800"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "day": "T5",
+      "dayNumber": 5,
+      "events": [
+        {
+          "type": "Demo Day",
+          "time": "All day",
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "duration": 1440,
+          "color": "#ff9800"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "day": "T6",
+      "dayNumber": 6,
+      "events": [
+        {
+          "type": "Demo Day",
+          "time": "All day",
+          "startTime": "00:00",
+          "endTime": "23:59",
+          "duration": 1440,
+          "color": "#ff9800"
+        }
+      ]
+    }
+  ]
+}
