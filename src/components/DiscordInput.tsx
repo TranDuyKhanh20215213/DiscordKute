@@ -6,7 +6,6 @@ import {
   Sticker,
   Send,
   Sparkles,
-  Slash,
 } from 'lucide-react';
 import { SlashCommand } from '../types';
 
@@ -94,20 +93,6 @@ export const DiscordInput: React.FC<DiscordInputProps> = ({
           placeholder={`Nhắn #${channelName} (Gõ / để chọn lệnh Trợ lý Kute)...`}
           className="flex-1 bg-transparent text-sm text-white placeholder-[#80848e] outline-none"
         />
-
-        {/* Slash Command Trigger Button */}
-        <button
-          onClick={() => setShowSlashMenu(!showSlashMenu)}
-          className={`px-2 py-0.5 rounded text-xs font-mono font-bold transition-all flex items-center gap-1 ${
-            showSlashMenu
-              ? 'bg-amber-500 text-black shadow'
-              : 'bg-[#2b2d31] text-amber-400 hover:bg-[#404249]'
-          }`}
-          title="Mở danh sách Slash Commands"
-        >
-          <Slash className="w-3.5 h-3.5" />
-          <span>/</span>
-        </button>
 
         {/* Media Icons */}
         <div className="flex items-center gap-2 text-[#b5bac1] hidden sm:flex">

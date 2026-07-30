@@ -32,6 +32,17 @@ export function useDiscordChat(selectedChannelId: string) {
       ...prev,
       [selectedChannelId]: [...(prev[selectedChannelId] || []), userMessage],
     }));
+
+    // Check if message mentions @Trợ lý Kute
+    const mentionsBotRegex = /@[\s]*(Trợ\s*lý\s*Kute|Kute)/i;
+    const mentionsBot = mentionsBotRegex.test(userText);
+
+    // If message doesn't mention bot, just display as normal channel chat
+    if (!mentionsBot) {
+      return;
+    }
+
+    // Only proceed with bot reply if message mentions the bot
     setIsBotTyping(true);
 
     try {
