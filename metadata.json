@@ -1,0 +1,6 @@
+{
+  "name": "Discord Chatbot AI20K - Trợ lý Kute",
+  "description": "UI Chatbot Discord hỗ trợ 24/7 cho cộng đồng AI20K Build Phase (Giải đáp FAQ, lịch học, Office Hours, slash commands).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
