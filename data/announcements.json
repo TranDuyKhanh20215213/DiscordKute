@@ -1,0 +1,49 @@
+[
+  {
+    "doc_id": "doc_001",
+    "title": "THÔNG BÁO LỊCH HOẠT ĐỘNG TRONG TUẦN",
+    "category": "Lịch tuần",
+    "content": "Lịch hoạt động dự kiến trong tuần của chương trình AI20K Build Phase:\n- Thứ 2 | 20:00: OFFICE HOURS 02 tại Kênh OFFICE HOURS - KÊNH 01. Nội dung: BTC hỗ trợ giải đáp các thắc mắc của các team trong quá trình triển khai.\n- Thứ 4 | 20:00: Mentor Duty. Hình thức: Sinh hoạt theo nhóm trong Zoom. Nội dung: Làm việc trực tiếp với mentor để nhận góp ý, rà soát tiến độ và điều chỉnh hướng triển khai sản phẩm.\n- Thứ 5 | 20:00: Workshop 3 (Kinh nghiệm quản lý dự án và duy trì năng suất phát triển sản phẩm AI - Diễn giả: Anh Lộc Đặng Founder Mindmaid & CTO AIV Group).\n- Thứ 6 | 20:00: OFFICE HOURS 03 tại Kênh OFFICE HOURS - KÊNH 01. Nội dung: Q&A cùng với diễn giả, hỗ trợ định hướng và tháo gỡ các vấn đề phát sinh.\n- Thứ 7 | 20:00: Mentor Duty. Hình thức: Sinh hoạt theo nhóm trong Zoom. Nội dung: Tiếp tục làm việc với mentor để cập nhật tiến độ, nhận phản hồi và chuẩn bị cho các mốc Gate tiếp theo.\n- Chủ Nhật | 20:00: Workshop 4. Chi tiết thông báo sau.",
+    "metadata": {
+      "organization": "BTC AI20K",
+      "target_audience": "Learners / Teams",
+      "type": "Schedule"
+    }
+  },
+  {
+    "doc_id": "doc_002",
+    "title": "THÔNG BÁO OFFICE HOURS 01",
+    "category": "Office Hours",
+    "content": "BTC tổ chức buổi Office Hours 01 đặc biệt nhằm hỗ trợ giải đáp thắc mắc của các bạn trong quá trình tham gia chương trình.\n- Thời gian: 20:00, ngày 25/07/2026.\n- Địa điểm: Kênh OFFICE HOURS - KÊNH 01.\n- Khách mời / Diễn giả: Thầy Ngoc Thanh Dinh (Giám đốc chương trình) và Admin/mentor ODIN.",
+    "metadata": {
+      "date": "2026-07-25",
+      "time": "20:00",
+      "location": "OFFICE HOURS - KÊNH 01",
+      "speakers": ["Thầy Ngoc Thanh Dinh", "Admin/mentor ODIN"]
+    }
+  },
+  {
+    "doc_id": "doc_003",
+    "title": "THÔNG BÁO WORKSHOP 02: Problem -> MVP Canvas",
+    "category": "Workshop",
+    "content": "Buổi Workshop 2 thuộc lịch định kỳ (Thứ 5 & Chủ Nhật) với chủ đề: Problem -> MVP Canvas.\n- Thời gian: 20:00, ngày 26/07/2026.\n- Hình thức: Online qua Zoom.\n- Diễn giả: ThS Lê Anh Tiến (Jimmy Lee) - Founder, CEO Bot bán hàng, Gương Mặt Trẻ Việt Nam Tiêu Biểu 2020.\n- Link Zoom: https://zoom.us/j/92862242782?pwd=9TkBzI58DeQCuzGbBJifDPYCY8VYMf.1\n- Meeting ID: 928 6224 2782 | Passcode: 232439",
+    "metadata": {
+      "date": "2026-07-26",
+      "time": "20:00",
+      "topic": "Problem -> MVP Canvas",
+      "speaker": "ThS Lê Anh Tiến (Jimmy Lee)"
+    }
+  },
+  {
+    "doc_id": "doc_004",
+    "title": "THÔNG BÁO WORKSHOP 03: Kinh nghiệm quản lý dự án và duy trì năng suất phát triển sản phẩm",
+    "category": "Workshop",
+    "content": "Buổi Workshop 3 giúp các team hiểu rõ hơn về cách phát triển sản phẩm AI từ bài toán thực tế đến hướng triển khai, bổ sung kỹ năng quản lý dự án, phân chia công việc, theo dõi tiến độ và phối hợp nhóm.\n- Thời gian: 20:00, ngày 30/07/2026.\n- Hình thức: Online qua Zoom.\n- Diễn giả: Anh Lộc Đặng — Founder Mindmaid & CTO, AIV Group (@G01 - Đặng Hải Lộc).\n- Link Zoom: https://zoom.us/j/92862242782?pwd=9TkBzI58DeQCuzGbBJifDPYCY8VYMf.1\n- Meeting ID: 928 6224 2782 | Passcode: 232439",
+    "metadata": {
+      "date": "2026-07-30",
+      "time": "20:00",
+      "topic": "Kinh nghiệm quản lý dự án AI",
+      "speaker": "Anh Lộc Đặng (Mindmaid & AIV Group)"
+    }
+  }
+]

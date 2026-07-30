@@ -1,0 +1,1152 @@
+[
+  {
+    "topic": "Trợ cấp của học viên",
+    "messages": [
+      {
+        "sender": "[Học viên - Thuỷ Nguyên]",
+        "timestamp": "16:01",
+        "content": "Dạ cho em hỏi sau khi xong project và em bảo lưu thì có được nhận trợ cấp không ạ?"
+      },
+      {
+        "sender": "[Học viên T058]",
+        "timestamp": "16:54",
+        "content": "Không bạn nhé. Thậm chí bạn đã nhận trợ cấp rồi và bảo lưu thì bạn có nghĩa vụ hoàn trả lại tiền cho chương trình đấy"
+      }
+    ]
+  },
+  {
+    "topic": "QR Feedback Vlearn",
+    "messages": [
+      {
+        "sender": "[Học viên 1]",
+        "timestamp": "10:40",
+        "content": "Hello @Lab Coach - Trần Hoàng Hà Mình mới vô, chưa được nghe giới thiệu nên chưa rõ Bạn có thể nói qua vài dòng về: Vlearn là gì? Download ở đâu không? Để trước khi quét mã QR ấy"
+      },
+      {
+        "sender": "[Lab Coach - Trần Hoàng Hà]",
+        "timestamp": "10:40 24/7/26",
+        "content": "VLearn sẽ là hệ thống học tập đồng hành cùng với mọi ng xuyên suốt chương trình nhé. Các bạn sẽ dùng Vlearn để theo dõi các bài giảng ở trên lớp, nó có các công cụ để hỗ trợ bạn trong quá trình học. Bạn có thể gõ vlearn.dev Đăng nhập vs username là mail vinuni và pass là mã SV của các bạn nhé."
+      },
+      {
+        "sender": "[Lab Coach - Trần Hoàng Hà]",
+        "timestamp": "10:40 24/7/26",
+        "content": "Một số trường hợp, các bạn chưa đăng nhập đc bằng mail vinuni do lúc tạo tk, các bạn vẫn chưa đc cấp mail của trường thì các bạn thử đăng nhập bằng mail cá nhân các bạn dùng trong chương trình nhé."
+      },
+      {
+        "sender": "[Học viên T067]",
+        "timestamp": "10:45 24/7/26",
+        "content": "mail vinuni của em đang bị lỗi em đăng nhập bằng mail cá nhân thì đang bị invalid credential như thế này ạ"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "10:48 24/7/26",
+        "content": "Cảm ơn bạn Mình có một vài ý kiến nhanh như này: Tín hiệu học tập đang hoạt động ==> nút chấm kia nên đổi sang màu xanh lá cây để thể hiện online. Phần nhiệm vụ: nên nói rõ, nhiệm vụ cần hoàn thành. Và nên đổi màu sang màu vàng cam, là đang cần đc làm. Thay vì màu đỏ (thường là quá hạn)"
+      },
+      {
+        "sender": "[Lab Coach - Trần Hoàng Hà]",
+        "timestamp": "10:50 24/7/26",
+        "content": "Ok, các bạn feedback qua mã QR kia giúp mình nhé ạ, để team có thể ghi nhận đầy đủ các feedback ạ."
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "10:50 24/7/26",
+        "content": "Và nên có điều hướng trực tiếp (click vô tới chỗ cần làm nhiệm vụ luôn)"
+      },
+      {
+        "sender": "[Học viên T087]",
+        "timestamp": "11:06 24/7/26",
+        "content": "chưa tải đc file pdf về ạ"
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "11:30 24/7/26",
+        "content": "File pdf là tài liệu của chương trình và chỉ lưu hành trong phạm vi chương trình nên sẽ không thể tải về Thành nhé"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "11:59 24/7/26",
+        "content": "phần quiz có vẻ chưa đúng (mặc dù đã chọn đáp án đúng). Mới đầu cứ nghĩ là mình chọn sai đáp án, sau khi vào check lại bằng cách học lại, và chọn ở phần học lại thì thấy báo đúng đáp án đó. Quay lại làm lại lần 2 vẫn báo không đúng. Tutor cũng không giải thích được nhiều"
+      },
+      {
+        "sender": "[Lab Coach-Mê Linh]",
+        "timestamp": "14:53 24/7/26",
+        "content": "Tụi mình đang investigate lỗi này nhe. Thanks bạn. Phần quiz chưa cod nhé"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "17:07 27/7/26",
+        "content": "@Lab Coach-Mê Linh hình như lỗi đăng nhập rồi ạ"
+      },
+      {
+        "sender": "[Lab Coach-Mê Linh]",
+        "timestamp": "17:08 27/7/26",
+        "content": "đúng tk mk vàd tên chưa nhỉ cho mình xin msssv nhaaap"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "17:11 27/7/26",
+        "content": "sorry mình nhập pass sinh viên mình vô lại rồi cảm ơn @Lab Coach-Mê Linh"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "12:11 28/7/26",
+        "content": "Bạn xem lại chỗ này xem nha. Trên vlearn Mô tả: Ở trang chủ thì nút chức năng đang hiện là thông tin học viên. Nhưng khi bấm Bắt đầu học, vào bài học thì hiện là Sinh viên ẩn danh và cũng không tương tác được. Dự đoán: Code chưa làm tới đoạn này. Chọn ngôn ngữ Tiếng Anh, nhưng chỉ thay đổi mỗi ngữ cảnh ở Menu top. Các nút chức năng khác không đổi. Giao diện sáng/tối nên đồng nhất cho tất cả các màn hình."
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "14:31 28/7/26",
+        "content": "Tụi mình đang cố gom feedback lại thành một luồng nên mọi người đưa vào đây nhé: Feedback, bug report vlearn.dev. Hoặc nhờ anh @Lab Coach - Trần Hoàng Hà đóng luồng này lại giúp em với, thanks anh."
+      },
+      {
+        "sender": "[Học viên T088]",
+        "timestamp": "10:18",
+        "content": "@Trợ lý Kute Có những post nào về chủ đề feedback"
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "10:18",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi thử @mention mình ở kênh khác xem, mình vẫn online đó"
+      },
+      {
+        "sender": "[Học viên T082]",
+        "timestamp": "15:35",
+        "content": "Anh chị confirm cho chúng đề tài này để em có thể lấy đó là đề tài cho Hackathon được không ạ"
+      }
+    ]
+  },
+  {
+    "topic": "Dữ liệu làm dự án VinUni",
+    "messages": [
+      {
+        "sender": "[Học viên 1]",
+        "timestamp": "",
+        "content": "Em chào anh chị ạ, anh chị cho em hỏi nếu team em làm dự án này thì có thể được VinUni hỗ trợ cung cấp dữ liệu không ạ?"
+      },
+      {
+        "sender": "[Học viên T029]",
+        "timestamp": "09:24",
+        "content": "Mình nghe là chương trình sẽ không cung cấp data đâu, bạn phải tự search đấy. Có mấy bài chia sẻ về nguồn lấy data trong channel chia sẻ đó."
+      },
+      {
+        "sender": "[Học viên T061]",
+        "timestamp": "09:39",
+        "content": "Nhưng đây là cho cổng thông tin học giả VinUni mà :v còn nếu trường k cho thì team phải lấy dữ liệu từ bên khác."
+      },
+      {
+        "sender": "[Học viên T015]",
+        "timestamp": "15:00",
+        "content": "Không em nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Dữ liệu điểm danh & Lỗi Checkout",
+    "messages": [
+      {
+        "sender": "[Học viên T062]",
+        "timestamp": "14:24 27/7/26",
+        "content": "Em muốn xem dữ liệu điểm danh của mình trên hệ thống của trường để đối chiếu với tình trạng tham gia học thực tế và kiểm tra xem có trường hợp điểm danh bị thiếu, sai hoặc chưa được cập nhật chính xác hay không. Mong BTC hướng dẫn giúp em."
+      },
+      {
+        "sender": "[Học viên T169]",
+        "timestamp": "14:33 27/7/26",
+        "content": "Khả năng là ko có, nhưng bạn thử gõ /rank vào các nhóm chat để xem xp hiện tại đi."
+      },
+      {
+        "sender": "[Học viên T062]",
+        "timestamp": "14:37 27/7/26",
+        "content": "Cái đó +xp khi tgia workshop à chứ tôi ko thấy +xp khi điểm danh trên lớp á."
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "14:37 27/7/26",
+        "content": "Thuộc phạm vi trường thì sẽ cần mail để hỏi nhé. Xem lại sổ tay sinh viên xem có địa chỉ không."
+      },
+      {
+        "sender": "[Học viên T062]",
+        "timestamp": "14:38 27/7/26",
+        "content": "Dạ cho em hỏi mình có thể liên hệ qua email nào ạ? Và em dùng email của chương trình để gửi câu hỏi đúng không ạ?"
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "14:39 27/7/26",
+        "content": "Xem lại sổ tay sinh viên xem có địa chỉ không nhé, phần này BTC build phase không có thông tin. Có thể hỏi @Lab Coach — Sang."
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "22:44 28/7/26",
+        "content": "Phần điểm danh này tụi mình chưa công khai được á Phong ơi, và để kiểm tra thông tin điểm danh cá nhân thì bạn có thể mail về aithucchien@vinuni.edu.vn nhé."
+      },
+      {
+        "sender": "[Học viên T137]",
+        "timestamp": "00:16",
+        "content": "@Lab Coach — Sang buổi sáng 29 lúc điểm danh checkout phòng E403 bị lỗi thì có cần liên hệ để check không ạ?"
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "07:01",
+        "content": "Bị sao mà lỗi vậy Khoa?"
+      },
+      {
+        "sender": "[Học viên T137]",
+        "timestamp": "08:59",
+        "content": "Em dùng 5G lúc submit bị lỗi và nhảy về trang welcome á anh. Nên em ko biết có nhận điểm danh hay không."
+      }
+    ]
+  },
+  {
+    "topic": "Trắc nghiệm Trợ lý Kute (Bot từ chối)",
+    "messages": [
+      {
+        "sender": "[Học viên T116]",
+        "timestamp": "14:45",
+        "content": "@Trợ lý Kute bạn có thể hoạt động ở đây được không?"
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "14:45",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi thử @mention mình ở kênh khác xem, mình vẫn online đó"
+      },
+      {
+        "sender": "[Học viên T041]",
+        "timestamp": "14:47",
+        "content": "@Trợ lý Kute hôm nay có những thông báo gì quan trọng?"
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "14:47",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi..."
+      },
+      {
+        "sender": "[Học viên T034]",
+        "timestamp": "14:51",
+        "content": "@Trợ lý Kute có thông báo gì mới từ anh Vonhatcuong?"
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "14:51",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi..."
+      },
+      {
+        "sender": "[Học viên T064]",
+        "timestamp": "14:55",
+        "content": "@Trợ lý Kute vì sao k trực ca ở kênh này?"
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "14:55",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi..."
+      }
+    ]
+  },
+  {
+    "topic": "Trò chuyện sinh hoạt & Tiện ích khoá học",
+    "messages": [
+      {
+        "sender": "[Học viên 1]",
+        "timestamp": "",
+        "content": "Mọi người ơi mình có đặt dư 1 đơn bún bò huế, bạn nào chốt thì . mình sẽ liên hệ nhá, có 45k 1 bát thui :<"
+      },
+      {
+        "sender": "[Học viên T058]",
+        "timestamp": "13:19",
+        "content": "Còn không bạn? Còn thì để mình."
+      },
+      {
+        "sender": "[Học viên 2]",
+        "timestamp": "",
+        "content": "Ae nào muốn xài ClaudeCode với Opus-5 free thì nhớ tham khảo bài viết này của mình nhaa."
+      },
+      {
+        "sender": "[Học viên T121]",
+        "timestamp": "13:33",
+        "content": "Claude đang khóc thét, có bác nào trải nghiệm tương tự không ạ. 4h chiều nộp checkpoint 3 mà cụt r."
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "13:51",
+        "content": "Claude console vẫn oke mà."
+      },
+      {
+        "sender": "[Học viên T121]",
+        "timestamp": "13:52",
+        "content": "Cái đó hình như là api key 5$ 1M cho doanh nghiệp hay sao á a."
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "13:53",
+        "content": "Trong trường có cây nước nóng nào không chị nhỉ?"
+      },
+      {
+        "sender": "[Học viên T227]",
+        "timestamp": "14:04",
+        "content": "Nếu bạn đang ở tầng 3 toà D thì ở phòng chuẩn bị có đấy."
+      }
+    ]
+  },
+  {
+    "topic": "Đề xuất kênh thông báo cho Leader & Đồ đạc cá nhân",
+    "messages": [
+      {
+        "sender": "[Học viên T222]",
+        "timestamp": "22:32",
+        "content": "Anh @Vonhatcuong ơi em có 1 đề xuất là cho phép leader được đăng thông báo lên kênh thông báo hoặc leader được tạo bài đăng mới để đăng thông báo cho nhóm, tại nhắn trong group dễ bị trôi á."
+      },
+      {
+        "sender": "[Học viên T162]",
+        "timestamp": "22:36",
+        "content": "Kênh thông báo thì qua mỗi ngày cũng bị daily đẩy mà."
+      },
+      {
+        "sender": "[Học viên T222]",
+        "timestamp": "22:36",
+        "content": "Vậy thì cho leader tạo bài đăng mới cũng được."
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "23:24",
+        "content": "Hi Phương BTC ghi nhận thông tin và sẽ cân nhắc... có thông tin mới BTC sẽ thông báo nhé."
+      },
+      {
+        "sender": "[Học viên T214]",
+        "timestamp": "23:05",
+        "content": "Chết giờ em mới nhớ ra, sáng nay em để quên cái ô ở phòng lý thuyết C401 có ai lụm được không, cho xin lại cái ô."
+      }
+    ]
+  },
+  {
+    "topic": "Quy định AI-Log & Nhật ký Brainstorm",
+    "messages": [
+      {
+        "sender": "[Học viên T213]",
+        "timestamp": "00:28",
+        "content": "@Vonhatcuong anh ơi cho em hỏi làm việc với AI về phần hiểu rõ vấn đề và bài toán, viết docs... chưa code, không có log về phần này có sao không ạ (ai-log chỉ về việc build chứ không tính đến phần brainstorm phải không ạ)?"
+      },
+      {
+        "sender": "[Học viên T058]",
+        "timestamp": "07:24",
+        "content": "Có phần để push log manual lên á bạn. Mà bạn lười thì dùng cho build thôi cũng được."
+      }
+    ]
+  },
+  {
+    "topic": "Thanh toán ChatGPT Plus, Thẻ Visa/Mastercard & Token Agent",
+    "messages": [
+      {
+        "sender": "[Học viên T207]",
+        "timestamp": "08:06",
+        "content": "Ở đây có ai thanh toán ChatGPT Plus mà bị decline không ạ? Mình dùng thẻ này vẫn mua API của ChatGPT được."
+      },
+      {
+        "sender": "[Học viên T121]",
+        "timestamp": "08:07",
+        "content": "Bạn dùng thẻ này mua bao giờ chưa?"
+      },
+      {
+        "sender": "[Học viên T162]",
+        "timestamp": "08:07",
+        "content": "Đổi thẻ thôi bạn ơi. Verify thẻ thì nó charge 1 đô đấy."
+      },
+      {
+        "sender": "[Học viên T100]",
+        "timestamp": "08:09",
+        "content": "Mastercard, JCB, Visa... Không dùng thì hủy thẻ thôi, mà hủy thẻ chưa qua 1 năm thì bị charge phí tùy ngân hàng."
+      },
+      {
+        "sender": "[Học viên T207]",
+        "timestamp": "08:10",
+        "content": "Tui thử mở thẻ Visa Eco của Techcombank cũng không được."
+      },
+      {
+        "sender": "[Học viên T015]",
+        "timestamp": "08:11",
+        "content": "Anh em cho hỏi Agent có thể dùng nhiều con cùng 1 lúc không? Tôi muốn đăng ký mấy con vì hôm qua con Plus lại cháy mất token rồi."
+      }
+    ]
+  },
+  {
+    "topic": "Sự cố Codelabs VLearn, Cohort K3/K4 & Nộp bài Lab",
+    "messages": [
+      {
+        "sender": "[Học viên 1]",
+        "timestamp": "20:11 24/7/26",
+        "content": "Anh @Lab Coach — Sang ơi, bài tập lab buổi hôm nay hạn đến bao giờ thế ạ. Em lỡ commit đè lên file template và exercise nên em muốn nộp lại có được không ạ?"
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "20:11 24/7/26",
+        "content": "hạn nộp đến 23:59 hôm nay (24-Jul) nhé"
+      },
+      {
+        "sender": "[Học viên T098]",
+        "timestamp": "20:35 24/7/26",
+        "content": "anh @Lab Coach — Sang ơi. cho em hỏi là sao e vào web codelabs vlearn mà của e không hiện chỗ paste link để nộp bài vậy ạ?"
+      },
+      {
+        "sender": "[Lab Coach - HoangHTB]",
+        "timestamp": "20:43 24/7/26",
+        "content": "b xoá cache, ctrl shift R hoặc qua tab ẩn danh log lại nhá, vì mình test vẫn bthg á."
+      },
+      {
+        "sender": "[Học viên T148]",
+        "timestamp": "20:51 24/7/26",
+        "content": "Anh @Lab Coach — Sang ơi, em không nộp lại link repo github mà copy lại 2 files gốc (template và exercise) rồi commit lại vào link cũ có được không ạ? Với cả tại sao em khóa 4 mà trong này nó lại hiện là khóa 3 ạ?"
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "20:53 24/7/26",
+        "content": "em theo dõi hình này để đổi cohort cho profile lại nhé, em gửi lại bằng link github cá nhân mà em làm bài nhé."
+      },
+      {
+        "sender": "[Học viên T174]",
+        "timestamp": "22:39 24/7/26",
+        "content": "a ơi chiều nay e có nộp bài rồi nhưng giờ e check lại thì thấy mất bài nộp rồi ạ, e có cần nộp lại ko ạ @Lab Coach — Sang"
+      },
+      {
+        "sender": "[Học viên T033]",
+        "timestamp": "08:25 25/7/26",
+        "content": "a ơi cho em hỏi em khóa 4 nhưng lỡ tay đổi sang cohort khóa 3 trong codelabs thì có sao ko ạ @Lab Coach — Sang (nó cho đổi 1 lần và mình lỡ đổi rồi)"
+      },
+      {
+        "sender": "[Học viên T127]",
+        "timestamp": "18:03 25/7/26",
+        "content": "@Lab Coach — Sang a ơi, e gửi bài qua nay vào thấy lỗi nên gửi lại, sau đó mới phát hiện mk vẫn ở c3 sau mới chuyển sang c4. Thì có bị trừ điểm vì nộp muộn ko ạ hay sẽ tính cho lần nộp đầu ạ?"
+      },
+      {
+        "sender": "[Lab Coach - HoangHTB]",
+        "timestamp": "18:15 25/7/26",
+        "content": "=)) dev cũng k lường trước được điều này, b cho mình email mình đổi lại nhé."
+      },
+      {
+        "sender": "[Học viên T065]",
+        "timestamp": "10:24 26/7/26",
+        "content": "các anh ơi, cho em hỏi với là em nộp cái lab trước khi bấm chuyển sang cohort 4. Ngày hôm qua em đã bấm chuyển sang K4, mà em không nộp lại lab không sao đúng không ạ?"
+      },
+      {
+        "sender": "[Lab Coach - HoangHTB]",
+        "timestamp": "11:18 26/7/26",
+        "content": "ksao nhá."
+      }
+    ]
+  },
+  {
+    "topic": "Quy đổi Điểm Demo vs Điểm XP & Đồ đạc thất lạc Lab E403",
+    "messages": [
+      {
+        "sender": "[Học viên T115]",
+        "timestamp": "13:45 27/7/26",
+        "content": "@Lab Coach — Sang @Lab Coach — Tai Thanh các a ơi các nhóm hôm thứ sáu lên demo có được ghi nhận thêm xp k ạ?"
+      },
+      {
+        "sender": "[Lab Coach — Tai Thanh]",
+        "timestamp": "13:46 27/7/26",
+        "content": "Này chỉ điểm cộng trên lớp thui nha. Còn XP là hoạt động ngoài lớp riêng á."
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "13:51 27/7/26",
+        "content": "điểm XP chỉ dùng cho hoạt động build phase buổi tối thôi nhé Huy, còn điểm cộng trên lớp thì Lab Coach bọn mình đều có ghi nhận cho mn rồi nhé!"
+      },
+      {
+        "sender": "[Học viên T070]",
+        "timestamp": "14:08 27/7/26",
+        "content": "Lab Coach cho em hỏi, ban nãy quét mã điểm danh, em chọn nhầm phòng và thời gian, sau đó em có quét và điền lại thì có bị ảnh hưởng gì không ạ?"
+      },
+      {
+        "sender": "[Học viên T060]",
+        "timestamp": "21:21 27/7/26",
+        "content": "a ơi cái bài demo project day 01 lab này các nhóm đã được cộng điểm chưa ạ?"
+      },
+      {
+        "sender": "[Lab Coach — Sang]",
+        "timestamp": "21:23 27/7/26",
+        "content": "có rồi nha Bảo, bọn mình có danh sách top 3 nhóm rồi."
+      },
+      {
+        "sender": "[Lab Coach — Tai Thanh]",
+        "timestamp": "21:40 27/7/26",
+        "content": "Bạn nào khoá 4 ở phòng lab E403 chiều nay 27/7/2026 để quên macbook liên hệ mình nhé."
+      },
+      {
+        "sender": "[Giảng viên Le Duy Dung]",
+        "timestamp": "08:30 28/7/26",
+        "content": "Thanh ơi, máy của thầy hôm qua để quên đó."
+      },
+      {
+        "sender": "[Học viên T172]",
+        "timestamp": "08:51 28/7/26",
+        "content": "Dạ em xin lỗi thầy ạ =))"
+      }
+    ]
+  },
+  {
+    "topic": "Khai giảng & Onboarding Server Discord (22/07 - 23/07/2026)",
+    "messages": [
+      {
+        "sender": "[Lab Coach - Phạm Thành]",
+        "timestamp": "21:24 22/7/26",
+        "content": "Mọi người vào chỗ Duyệt kênh (Browse Channels) để chọn hiển thị các kênh ẩn của lớp nhé."
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "21:25 22/7/26",
+        "content": "Về các thao tác và quy tắc trên hệ thống vẫn như mùa 1 và 2. Ai có issue anh em bảo các bạn tạo ticket nhé."
+      },
+      {
+        "sender": "[Trợ lý Kute APP]",
+        "timestamp": "21:43 22/7/26",
+        "content": "ơ kênh này mình không trực ca nha bạn ơi thử @mention mình ở kênh khác xem, mình vẫn online đó"
+      },
+      {
+        "sender": "[BTC Vonhatcuong]",
+        "timestamp": "22:00 22/7/26",
+        "content": "🤖-gõ-commands sẽ ở đây mới chat với Bot được nhé. Role của mọi người sẽ không tag bot ở các kênh khác để tránh rác."
+      },
+      {
+        "sender": "[Admin — ODIN]",
+        "timestamp": "12:47 23/7/26",
+        "content": "Cả nhà nhớ bấm submit Hoàn thiện (Complete) để chính thức được onboarding vào server discord và mở khoá các tính năng nhắn tin nhé @everyone"
+      }
+    ]
+  },
+  {
+    "topic": "Vấn đề về tài khoản discord",
+    "messages": [
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "2:59 CH",
+        "content": "Qua anh ODIN bảo mail khác cũng được bạn ạ, bạn cứ mail ADMIN hoặc tạo ticket cho chắc"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "2.\tMình tưởng tài khoản được lập bằng email chứ nó không gửi xác nhận về email à"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "3:02 CH",
+        "content": "Tài khoản signup bằng sđt ạ =))"
+      },
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "3:02 CH",
+        "content": "check phần tin nhắn rác xem có k bro, trước tin nhắn OTP bảo hiểm của tôi cũng vào spam"
+      }
+    ]
+  },
+  {
+    "topic": "Chưa được mời vào repo khi cài ai log",
+    "messages": [
+      {
+        "sender": "[Học viên T001]",
+        "timestamp": "Recent",
+        "content": "CT — 26/07/2026 8:20 CH"
+      }
+    ]
+  },
+  {
+    "topic": "em đã vào team nhưng không thấy repo, mọi người cho em hỏi cách giải quyết với ạ",
+    "messages": [
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "8:22 CH",
+        "content": "check email xem có lời mời vào team k bạn"
+      },
+      {
+        "sender": "[Học viên T001]",
+        "timestamp": "Recent",
+        "content": "CT — 26/07/2026 8:25 CH"
+      }
+    ]
+  },
+  {
+    "topic": "tks mọi người mình đã vào được ạ",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "4.\tmọi người ai bị giống mình thì vào setting của github - organizations - sau đó accept"
+      },
+      {
+        "sender": "[Học viên T183]",
+        "timestamp": "8:26 CH",
+        "content": "làm theo tài liệu hướng dẫn là được bạn nhỉ"
+      }
+    ]
+  },
+  {
+    "topic": "Thành viên trong nhóm rời đi có ảnh hưởng đến build phase không",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:55 CH",
+        "content": "Bạn tạo ticket hoặc tag mấy a/c lab coach zô nhé"
+      }
+    ]
+  },
+  {
+    "topic": "Xin slot mở thêm đề tài FIN-07",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:31 CH",
+        "content": "bạn thử tạo ticket nữa xem sao"
+      }
+    ]
+  },
+  {
+    "topic": "Lấy áo của chương trình",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:45 CH",
+        "content": "Hôm qua em không đi khai giảng nên chưa nhận được áo ạ, em có thể liên hệ ai để lấy áo ạ. Em xin cảm ơn"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:35 CH",
+        "content": "cái này chắc sang tuần sẽ có thông tin để cho các bạn lấy bổ sung áo nha"
+      }
+    ]
+  },
+  {
+    "topic": "Slide bài giảng",
+    "messages": [
+      {
+        "sender": "[Học viên T087]",
+        "timestamp": "Recent",
+        "content": "CT — 24/07/2026 3:26 CH"
+      }
+    ]
+  },
+  {
+    "topic": "Em muốn hỏi là slide đang học ở trên lớp em có thể xem lại ở đâu , ở trên Vlearn em thấy slide không giống ạ",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "3:27 CH",
+        "content": "Bạn qua web https://aithucchien.vinuni.edu.vn/"
+      }
+    ]
+  },
+  {
+    "topic": "Home",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "3.\tNha"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "4.\tBên mình đang fix issue"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "5.\tHẹn tuần sau up đủ slide nhé"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "Chọn nhầm khóa khi vào codelabs"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:36 CH",
+        "content": "Lúc sáng em có vào codelabs và đã lỡ chọn nhầm khóa 3, em không tìm được nút đổi lại, em phải liên hệ ai để được đổi lại ạ??."
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:38 CH",
+        "content": "@Lab Coach — Sang"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "Lab Coach — Sang [A\\],  — 24/07/2026 2:53 CH"
+      }
+    ]
+  },
+  {
+    "topic": "hi Quang, tụi mình ghi nhận theo mã học viên của bạn rồi và sẽ đổi lại giúp bạn nhé",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:53 CH",
+        "content": "Dạ em cảm ơn ạ"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "T094 - Phan Hoàng Dũng - 01348"
+      }
+    ]
+  },
+  {
+    "topic": "em cũng có cùng vấn đề ạ anh đổi giúp em nhé ạ. em cảm ơn ạ",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:28 CH",
+        "content": "ok noted @T094 - Phan Hoàng Dũng - 01348"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "T052 - Nguyên - 01798"
+      }
+    ]
+  },
+  {
+    "topic": "Em cũng có cùng vấn đề. Mong anh giúp đỡ, em cảm ơn ạ.",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "8:41 CH",
+        "content": "team codelabs đã nhận thông tin của mn rồi nhé"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "Recent",
+        "content": "đã ra mắt tính năng chuyển cohort, hạn tới chủ nhật, những con chiêm nào lầm lỡ click nhầm thì có thể chuyển nhá"
+      }
+    ]
+  },
+  {
+    "topic": "Sai lớp lý thuyết trên Phoenix",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:02 CH",
+        "content": "Các a cho e hỏi thông tin lớp học lý thuyết của em trên web Phoenix đang bị sai so với hiện tại và e không thấy chỗ sửa trên web ạ. Các a cho e hỏi là có bị vấn đề gì không ạ?"
+      }
+    ]
+  },
+  {
+    "topic": "LAB 01",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:08 CH",
+        "content": "Em muốn hỏi là nếu git của em đang là 1 tài khoản, nhưng sáng em làm lab lại commit repo bằng git cá nhân thì có được không ạ"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:18 CH",
+        "content": "@Lab Coach — Sang"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:19 CH",
+        "content": "tụi mình sẽ ghi nhận theo mã hv á Mai, Mai xác nhận giúp mình đã đúng mã chưa nghenn"
+      }
+    ]
+  },
+  {
+    "topic": "Chia người hướng dẫn",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:39 CH",
+        "content": "Về phần này thì khi nào sẽ chia người hướng dẫn cho các đội và liên hệ với người hướng dẫn kiểu gì ạ. em cảm ơn"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:25 CH",
+        "content": "Sau khi tạo nhóm xong, các mentor sẽ được phân vào nhóm trên discord nhen Sẽ có một kênh riêng để liên lạc với mentor nhen"
+      }
+    ]
+  },
+  {
+    "topic": "Lỗi AI Log Antigravity IDE",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:21 CH",
+        "content": "Khi thực hiện git push hoặc chạy lệnh quét log python scripts/log_antigravity.py thì scripts ghi log hiện tại mới chỉ log khi AI thực hiện lệnh run_command , còn các trường hợp khác như promt với AI trên giao diện GUI của IDE đều không được LOG . Liệu đây có phải là lỗi không ạ ?"
+      },
+      {
+        "sender": "[— ODIN — 24/07/2026 1]",
+        "timestamp": "0:23 CH",
+        "content": "Bạn hoàn toàn có thể chủ động custom script lại để phù hợp nhé. BTC yêu cầu prompt là chính nha"
+      }
+    ]
+  },
+  {
+    "topic": "Claude Code (VS Code) lỗi subscription",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:07 SA",
+        "content": "Mục tiêu: Dùng Claude Code (gói Pro) trong VS Code để verify AI logging hook cho project AI20K."
+      }
+    ]
+  },
+  {
+    "topic": "lỗi resubmit lab1",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:35 CH",
+        "content": "em có nộp lab1 từ chiều rồi ,tối em mở lại mà nhỡ nhấn submit lần 2 mà nó ghi đè lên luôn lần 1"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:21 SA",
+        "content": "Bạn theo dõi ở đây nhé thông-báo-chung"
+      }
+    ]
+  },
+  {
+    "topic": "Câu hỏi trắc nghiệm trên Vlearn",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:38 CH",
+        "content": "Dạ cho em hỏi đáp án câu hỏi trắc nghiệm sau mỗi bài học trên Vlearn có đúng không ạ."
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:24 SA",
+        "content": "cái này mình demo thui nha"
+      }
+    ]
+  },
+  {
+    "topic": "SET UP PHOENIX",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:17 SA",
+        "content": "em làm theo video mà ko tìm thấy repo ạ"
+      },
+      {
+        "sender": "[— ODIN — 25/07/2026 1]",
+        "timestamp": "0:18 SA",
+        "content": "không bắt buộc nhé Huy, mỗi cohort có thể có vài thay đổi nhỏ, ở cohort hiện tại repo của team mình là P-048 nhé"
+      }
+    ]
+  },
+  {
+    "topic": "Tài liệu hướng dẫn",
+    "messages": [
+      {
+        "sender": "[Học viên G10]",
+        "timestamp": "9:45 CH",
+        "content": "Dạ cho em hỏi là có tài liệu nào tổng hợp tất cả mọi thứ về chương trình không ạ."
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:00 CH",
+        "content": "team labcoach đang tổng hợp và verify lại nha bạn"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:55 SA",
+        "content": "oki, để anh sẽ thử làm một static web tổng hợp tài liệu"
+      }
+    ]
+  },
+  {
+    "topic": "Chưa truy cập được repository GitHub P-017",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:22 CH",
+        "content": "Mục tiêu: Mình muốn truy cập repository GitHub của team P-017 để clone dự án."
+      },
+      {
+        "sender": "[— ODIN — 25/07/2026 1]",
+        "timestamp": "2:51 CH",
+        "content": "BTC ghi nhận thông tin này của team nhé"
+      }
+    ]
+  },
+  {
+    "topic": "Đổi tên nhóm và role leader trên Phoenix",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:37 CH",
+        "content": "Dạ BTC cho em hỏi là mình có thể đổi tên nhóm và role Leader được không ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:20 SA",
+        "content": "Vào Phoenix chọn đội của tôi là có hết nha."
+      }
+    ]
+  },
+  {
+    "topic": "Không thấy file pyproject.toml trên repo của nhóm",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:58 CH",
+        "content": "Khi em đang cài dependencies thì không thấy file pyproject.toml nên ko chạy được lệnh pip install dev"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "3:49 CH",
+        "content": "Dùng lệnh pip install -r requirements.txt nhé bạn."
+      }
+    ]
+  },
+  {
+    "topic": "Vấn đề làm bài tập trên trang vinuni.edu.vn",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:21 SA",
+        "content": "Mọi người cho em hỏi là làm Lab trên Vlearn và Github thì có cần nộp trên vinuni.edu.vn nữa không ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:21 CH",
+        "content": "mọi người nộp bài tập thực hành trên VLearn nhé!"
+      }
+    ]
+  },
+  {
+    "topic": "Vấn đề chia lớp giai đoạn 2",
+    "messages": [
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "4:14 CH",
+        "content": "Giai đoạn 2 khi chọn 3 định hướng sẽ chia lớp 2 khoá như nào ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:20 CH",
+        "content": "Giai đoạn 2 thời gian học là 9h-13h và sau đó mọi người tự quyết nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Về phần kênh thảo luận cho các nhóm Build Phase",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "6:43 CH",
+        "content": "BTC có thể cấp quyền pin message cho các kênh nhóm không ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "6:55 CH",
+        "content": "Oke để sau khi hoàn thành công tác xếp team tụi mình sẽ mở thêm quyền nhé"
+      }
+    ]
+  },
+  {
+    "topic": "Xoá lịch sử commit của BTC",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "7:16 CH",
+        "content": "Thao tác khởi tạo repo git history chỉ cần 1 người trong nhóm làm thôi đúng không ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "7:52 CH",
+        "content": "1 người làm trên main là được rồi b"
+      }
+    ]
+  },
+  {
+    "topic": "Không đăng nhập được mail trường",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "3:37 CH",
+        "content": "Account mail trường đúng nhưng Microsoft Authenticator không hiện mã QR/mã xác nhận."
+      },
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "3:41 CH",
+        "content": "Đợi sang t2 bên support IT gỡ xác minh 2 lớp bạn mới đăng nhập lại được. Thêm phương thức phụ SMS/SĐT phòng trường hợp lỗi."
+      }
+    ]
+  },
+  {
+    "topic": "Thông tin liên hệ khi xin nghỉ phép",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "6:54 SA",
+        "content": "Em muốn hỏi thông tin liên hệ của giảng viên/BTC để xin nghỉ học ngày 24/7."
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "7:03 SA",
+        "content": "Bạn gửi mail qua hòm thư btc aithucchien@vinuni.edu.vn nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Mẫu BRD và PRD cho sản phẩm AI",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:53 CH",
+        "content": "Mọi người có mẫu BRD và PRD nào hiệu quả khi phát triển sản phẩm AI không ạ?"
+      },
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "6:44 CH",
+        "content": "Lựa chọn tối ưu nhất cho nhóm nhỏ 4 người là Notion hoặc Confluence. Tách rõ BRD cho bài toán business và PRD cho bài toán kỹ thuật (Input, Output, Latency, Accuracy)."
+      }
+    ]
+  },
+  {
+    "topic": "Đánh giá ghép team nếu chưa có nhóm",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "9:35 CH",
+        "content": "Nếu không tìm được nhóm thì BTC ghép team như thế nào ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "4:48 CH",
+        "content": "BTC sẽ dựa vào kỹ năng và kinh nghiệm bạn khai báo khi onboard để ghép nhóm phù hợp."
+      }
+    ]
+  },
+  {
+    "topic": "MSSV khác nhau giữa Gmail và Phoenix",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "8:48 CH",
+        "content": "MSSV của em bị khác nhau giữa Gmail và Phoenix thì nên dùng mã nào?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:30 CH",
+        "content": "Chắc qua tuần mấy case mssv này mới có thông tin, lúc đó cập nhật thôi các bạn."
+      }
+    ]
+  },
+  {
+    "topic": "Sửa code AI-log có bị trừ điểm không",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:23 CH",
+        "content": "Sửa code trong folder /scripts để nhận AI-log trên Phoenix có bị trừ điểm không ạ?"
+      },
+      {
+        "sender": "[— ODIN — 25/07/2026 1]",
+        "timestamp": "1:24 CH",
+        "content": "Nguyên hoàn toàn có quyền thay đổi source code nhé, chỉ cần đảm bảo log gửi lên server minh bạch."
+      }
+    ]
+  },
+  {
+    "topic": "Thông tin chuyển lớp",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "8:42 CH",
+        "content": "Nhóm em có 3 người bên lớp C401 thì có chuyển sang C401 chung được không ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "5:21 SA",
+        "content": "Việc chuyển lớp và chuyển khóa sẽ không thực hiện được bạn nhé. Học viên có thể ghép nhóm khác lớp thoải mái."
+      }
+    ]
+  },
+  {
+    "topic": "Nghỉ học bị thiếu bài lab",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "2:53 SA",
+        "content": "Em nghỉ ốm vào viện không có máy hoàn thiện bài lab thì làm sao ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "8:08 CH",
+        "content": "Nên chủ động gửi giấy xác nhận nhập viện và liên hệ trực tiếp giảng viên để xin hỗ trợ gia hạn."
+      }
+    ]
+  },
+  {
+    "topic": "Bot vào server nhóm chung",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:15 SA",
+        "content": "Em muốn xin cho bot trợ lý tổng hợp thông báo vào server nhóm chung khóa."
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "8:21 SA",
+        "content": "Bạn nên tạo ticket để admin kiểm tra và duyệt thêm bot vào server nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Vấn đề email Discord",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:18 CH",
+        "content": "Email Discord khác email đăng ký chương trình có sao không ạ?"
+      },
+      {
+        "sender": "[— ODIN — 24/07/2026 1]",
+        "timestamp": "0:19 CH",
+        "content": "Không bắt buộc email Discord phải giống với email đăng ký chương trình nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Vấn đề Check Status Pull Request GitHub",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:07 SA",
+        "content": "Mỗi nhánh của em không được check status thì làm sao ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "0:10 SA",
+        "content": "Bạn tạo 1 Pull Request rồi merge vào nhánh main là xong nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Thiếu thành viên nhóm trên Discord Forum",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:36 SA",
+        "content": "Forum nhóm bị thiếu thành viên thì xử lý sao ạ?"
+      },
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:52 SA",
+        "content": "Vào channel #gõ-commands gõ lệnh /myteam members để đồng bộ thành viên vào forum nhé."
+      }
+    ]
+  },
+  {
+    "topic": "Những việc cần làm sau khi vào team",
+    "messages": [
+      {
+        "sender": "[Học viên]",
+        "timestamp": "1:32 CH",
+        "content": "Cần làm gì sau khi vào team?"
+      },
+      {
+        "sender": "[Học viên T071]",
+        "timestamp": "1:37 CH",
+        "content": "Liên lạc đội chuẩn bị chọn đề tài, theo dõi các kênh Discord để cập nhật thông báo và bài lab."
+      }
+    ]
+  }
+]

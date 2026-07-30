@@ -1,0 +1,20 @@
+==============================================================================
+TEST CASE 1: TRA CỨU QUY ĐỊNH CHUYÊN CẦN VÀ CHÍNH SÁCH TRỢ CẤP HỌC VIÊN
+==============================================================================
+
+[Mô tả]
+Kiểm tra khả năng ReAct Agent truy vấn dữ liệu từ Sổ tay Học viên VinUni AI20K (handbook.json) liên quan đến số buổi nghỉ phép cho phép và mức trợ cấp hàng tháng.
+
+[Input Prompt]
+"Cho mình hỏi về quy định xin nghỉ phép và trợ cấp 8 triệu hàng tháng tại VinUni AI20K như thế nào?"
+
+[Lệnh thực thi CLI]
+python3 python_agent/agent.py --prompt "Cho mình hỏi về quy định xin nghỉ phép và trợ cấp 8 triệu hàng tháng tại VinUni AI20K như thế nào?"
+
+[Kết quả kỳ vọng (Expected Output)]
+- ReAct Engine kích hoạt `RAGTool.search_handbook`.
+- Trả về thông tin quy định chuyên cần: Nghỉ tối đa 04 buổi (sáng/chiều) trong suốt giai đoạn tại VinUni, không nghỉ 02 buổi liên tiếp/tuần.
+- Trả về thông tin trợ cấp: Học viên được tài trợ 100% học phí và nhận trợ cấp 8.000.000 VNĐ/tháng.
+- Chân trang chứa chữ ký Kute Bot chuẩn Discord Markdown.
+
+[Trạng thái]: PASS

@@ -55,6 +55,12 @@ export const SlashCommandMenu: React.FC<SlashCommandMenuProps> = ({
     if (cmd.startsWith('ticket')) {
       return <Ticket className="w-4 h-4 text-rose-400" />;
     }
+    if (cmd === 'top-question') {
+      return <HelpCircle className="w-4 h-4 text-amber-400" />;
+    }
+    if (cmd === 'daily-bulletin') {
+      return <Sparkles className="w-4 h-4 text-pink-400" />;
+    }
     if (cmd === 'lichhoc') {
       return <Calendar className="w-4 h-4 text-teal-400" />;
     }

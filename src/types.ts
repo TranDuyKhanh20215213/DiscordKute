@@ -5,18 +5,34 @@ export type RoleCategory = 'Admin' | 'Program Director' | 'Coach' | 'Bot & Tiệ
 export interface DiscordUser {
   id: string;
   name: string;
+  username?: string;
   avatar: string;
   status: UserStatus;
+  statusText?: string;
   customStatus?: string;
-  roleCategory: RoleCategory;
+  roleCategory?: RoleCategory;
   roleTitle?: string;
+  role?: string;
   isBot?: boolean;
+  team?: string;
+  joinedDate?: string;
+  xp?: number;
+  rank?: number;
+  badges?: string[];
   activity?: {
     name: string;
     type: 'Playing' | 'Listening' | 'Streaming';
     details?: string;
     icon?: string;
   };
+}
+
+export interface DiscordGuild {
+  id: string;
+  name: string;
+  icon: string;
+  unreadCount?: number;
+  active?: boolean;
 }
 
 export interface EmbedField {
@@ -35,11 +51,12 @@ export interface EmbedActionButton {
 export interface DiscordEmbed {
   title?: string;
   description?: string;
-  color?: string; // hex color e.g. "#EAB308"
+  color?: string;
   fields?: EmbedField[];
   footer?: string;
   timestamp?: string;
   actionButtons?: EmbedActionButton[];
+  buttons?: EmbedActionButton[];
 }
 
 export interface ChatMessage {
@@ -51,6 +68,8 @@ export interface ChatMessage {
     isBot?: boolean;
     botTag?: string;
     roleColor?: string;
+    status?: UserStatus;
+    roleCategory?: RoleCategory;
   };
   content: string;
   timestamp: string;
@@ -78,10 +97,17 @@ export interface ChatMessage {
 export interface Channel {
   id: string;
   name: string;
-  category: string;
+  category?: string;
   type: 'text' | 'announcement' | 'forum' | 'ticket';
   topic?: string;
+  unread?: boolean;
   unreadCount?: number;
+}
+
+export interface ChannelCategory {
+  id: string;
+  name: string;
+  channels: Channel[];
 }
 
 export interface ForumPost {

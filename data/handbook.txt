@@ -1,0 +1,74 @@
+CHƯƠNG TRÌNH ĐÀO TẠO
+NHÂN TÀI AI THỰC CHIẾN TẬP ĐOÀN VINGROUP
+SỔ TAY HỌC VIÊN
+© VinUniversity | All rights reserved | Version 1.0
+
+Thân gửi Học viên Chương trình Đào tạo Nhân tài AI Thực chiến,
+Chào mừng các bạn đến với Chương trình Đào tạo Nhân tài AI Thực chiến – một sáng kiến quy mô lớn do Tập đoàn Vingroup tài trợ, với mục tiêu kiến tạo lực lượng nhân lực AI chất lượng cao, có năng lực “nói được – làm được”, góp phần thúc đẩy sự phát triển của đất nước trong kỷ nguyên số.
+Trong suốt chương trình, các bạn sẽ trải qua một hành trình học tập – thực hành – thực chiến liên tục, được thiết kế nhằm phát triển toàn diện năng lực chuyên môn, tư duy đổi mới sáng tạo, và khả năng ứng dụng AI vào các bài toán thực tế.
+GS.TS. Dương Nguyên Vũ
+Phó Hiệu trưởng Trường Đại học VinUni
+
+Đặc điểm nổi bật của chương trình:
+1. Chương trình thiết kế theo khung năng lực SFIA (Chuẩn năng lực kỷ nguyên thông tin – Skills Framework for the Information Age). SFIA công bố đã có hơn 12.000 người dùng doanh nghiệp từ 170 quốc gia.
+2. Học viên có 03 tuần thực học về tư duy AI, đạo đức Al, kỹ năng AI, giải quyết vấn đề bằng trợ lý Al… với sự hướng dẫn của giảng viên cơ hữu và liên kết của VinUni.
+3. Học viên có 09 tuần thực chiến với dự án AI thật, được đội ngũ huấn luyện viên là quản lý dự án AI của Vingroup và các doanh nghiệp đối tác kèm cặp.
+4. Học viên được miễn học phí và nhận phụ cấp 8 triệu VND/tháng trong suốt thời gian tham gia chương trình.
+5. Học viên tốt nghiệp có cơ hội được tuyển dụng vào các P&L của Vingroup với mức lương đặc biệt hấp dẫn, phụ thuộc vào năng lực thực chiến.
+6. Chứng chỉ đào tạo do Trường Đại học VinUni và Tập đoàn Vingroup đồng cấp, danh giá và uy tín.
+
+Cấu trúc chương trình: (12 tuần, full-time)
+- GIAI ĐOẠN 1 (03 TUẦN): Xây dựng nền tảng toàn diện. Trang bị kiến thức và kỹ năng nền tảng qua 3 trụ cột: P1: AI Business & Product, P2: AI Infrastructure & Data, P3: AI Application.
+- GIAI ĐOẠN 2 (03 TUẦN): Đào sâu theo định hướng chuyên môn. Chọn 1 trong 3 hướng chuyên sâu trên.
+- GIAI ĐOẠN 3 (06 TUẦN): Thực chiến tại doanh nghiệp đối tác. Học viên tham gia thực chiến dự án tại doanh nghiệp: Làm việc theo thời gian thực tế, tham gia các dự án, áp dụng kiến thức.
+
+Danh sách các công ty thực tập:
+Các doanh nghiệp tham gia giai đoạn thực chiến chủ yếu là các công ty công nghệ trực thuộc Tập đoàn Vingroup, bao gồm: VinSmartFuture, VinSOC, VinRobotics, VinMotion, VinDynamics, v.v. Cơ sở hoạt động tại cả Hà Nội và TP. Hồ Chí Minh. Ban Tổ chức dự kiến ưu tiên bố trí thực chiến tại VinSmartFuture.
+
+Thời khóa biểu:
+Địa điểm: Trường Đại học VinUni | KĐT Vinhomes Ocean Park, Gia Lâm, Hà Nội
+- Buổi sáng (9:00 - 13:00): Học lý thuyết kết hợp thực hành có hướng dẫn
+- Buổi chiều (14:00 - 18:00): Thực hành lab / coding
+- Buổi tối & cuối tuần: Phát triển dự án nhóm (khoảng 3 học viên/nhóm), chọn đề bài và xây dựng dự án. Hỗ trợ qua các kênh và hoạt động online.
+
+Đánh giá quá trình học tập:
+Học viên sẽ được đánh giá dựa trên:
+1. Điểm bài thực hành labs hàng ngày (tuần 1-6)
+2. Điểm quá trình và kết quả dự án #build (tuần 1-6)
+3. Điểm thi giữa kỳ (ở tuần thứ 6)
+4. Điểm quá trình thực chiến tại doanh nghiệp
+5. Điểm chuyên cần và thái độ
+Sử dụng LearnWorlds làm hệ thống Quản lý Học tập (LMS).
+
+Các dịch vụ tiện ích:
+- Phòng học: Nhà C và nhà E tại VinUni. (Phòng C401, E402, E403).
+- KẾT NỐI INTERNET (WI-FI): Cung cấp hệ thống wifi đường truyền riêng dành cho học viên AI.
+- MÃ HỌC VIÊN - THẺ HỌC VIÊN: Sử dụng để ra vào trường.
+- THƯ VIỆN, DỊCH VỤ ĂN UỐNG, CANTEEN, KHU VỰC ĐỖ XE VÀ SẠC XE ĐIỆN.
+
+Quy định đào tạo:
+1. Quy định chuyên cần:
+Học viên được phép nghỉ tối đa 04 buổi (sáng hoặc chiều) trong toàn bộ thời gian học tập tại VinUni (giai đoạn 1 và 2), và không được nghỉ 02 buổi liên tiếp trong cùng một tuần. Trường hợp nghỉ quá số buổi phải được Giám đốc phê duyệt.
+2. Bảo lưu kết quả học tập: Không áp dụng chính sách bảo lưu thông thường. Chỉ xem xét các trường hợp khẩn cấp hoặc bất khả kháng.
+
+ĐIỀU KIỆN CÔNG NHẬN HOÀN THÀNH CHƯƠNG TRÌNH:
+Đạt điểm tổng kết từ mức đạt (Pass) trở lên; Tham gia đủ thời lượng; Không vi phạm kỷ luật.
+
+THÔNG TIN VỀ CHÍNH SÁCH TRỢ CẤP:
+Được tài trợ 100% học phí và nhận trợ cấp 8 triệu đồng/tháng.
+Nghĩa vụ bồi hoàn trợ cấp nếu tự ý nghỉ học/rút khỏi chương trình, vi phạm kỷ luật/bảo mật, hoặc cung cấp thông tin sai lệch.
+
+Câu hỏi thường gặp:
+- Chương trình tập trung vào lĩnh vực nào? AI Business and Product, AI and Data Infrastructure, AI Applications.
+- Quy trình xin nghỉ phép? Thông báo trước với BTC/ mentor, nêu rõ lý do và thời gian, được xác nhận trước khi nghỉ.
+- Sinh viên năm 3, 4 còn lịch học trên trường có tham gia được không? Có thể tham gia nếu sắp xếp được thời gian cam kết gần như toàn thời gian trong suốt chương trình.
+- Có thể vừa đi làm vừa tham gia không? Không khuyến khích.
+- Cần mang laptop gì? CPU Intel Core i7 / Apple M2 trở lên, RAM 16GB, SSD 256GB.
+- Thực tập tại TP. Hồ Chí Minh? Tùy theo dự án và đối tác từng thời điểm.
+
+Liên hệ:
+- GS. Dương Nguyên Vũ (Trưởng Ban chỉ đạo): vu.dn@vinuni.edu.vn
+- TS. Đinh Ngọc Thạnh (Giám đốc chương trình): thanh.dn@vinuni.edu.vn
+- TS. Lê Duy Dũng (Giám đốc chương trình): dung.ld@vinuni.edu.vn
+- Phụ trách học viên (Phạm Quốc Khánh): Email AIThucchien@vinuni.edu.vn, Điện thoại 024 7108 9779 (Ext. 9903).
+- Website: vinuni.edu.vn

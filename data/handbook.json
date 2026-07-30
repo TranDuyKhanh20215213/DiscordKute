@@ -1,0 +1,80 @@
+{
+  "title": "SỔ TAY HỌC VIÊN CHƯƠNG TRÌNH ĐÀO TẠO NHÂN TÀI AI THỰC CHIẾN TẬP ĐOÀN VINGROUP",
+  "organization": "Trường Đại học VinUni & Tập đoàn Vingroup",
+  "version": "1.0",
+  "leadership": {
+    "steering_committee_head": "GS.TS. Dương Nguyên Vũ - Phó Hiệu trưởng Trường Đại học VinUni (vu.dn@vinuni.edu.vn)",
+    "program_directors": [
+      "TS. Đinh Ngọc Thạnh - Giám đốc chương trình (thanh.dn@vinuni.edu.vn)",
+      "TS. Lê Duy Dũng - Giám đốc chương trình (dung.ld@vinuni.edu.vn)"
+    ],
+    "student_affairs": "Phạm Quốc Khánh - Chuyên viên Quản lý Đào tạo (Email: AIThucchien@vinuni.edu.vn, Phòng I-114, Tầng 1, Nhà I, VinUni)",
+    "hotline": "024 7108 9779 (Ext. 9903 - Hỗ trợ kỹ thuật)",
+    "website": "vinuni.edu.vn"
+  },
+  "key_features": [
+    "1. Khung năng lực SFIA (Skills Framework for the Information Age) chuẩn quốc tế.",
+    "2. 03 tuần thực học về tư duy AI, đạo đức AI, kỹ năng AI, giải quyết vấn đề bằng trợ lý AI cùng giảng viên VinUni.",
+    "3. 09 tuần thực chiến dự án AI thật với HLV là quản lý dự án AI của Vingroup và doanh nghiệp đối tác kèm cặp.",
+    "4. Miễn 100% học phí và nhận phụ cấp 8 triệu VND/tháng trong suốt thời gian tham gia chương trình.",
+    "5. Học viên tốt nghiệp có cơ hội tuyển dụng vào các P&L của Vingroup với mức lương đặc biệt hấp dẫn.",
+    "6. Chứng chỉ đào tạo do Trường Đại học VinUni và Tập đoàn Vingroup đồng cấp."
+  ],
+  "structure": {
+    "phase_1": "Giai đoạn 1 (03 tuần): Nền tảng toàn diện tại VinUni. Trụ cột P1: AI Business & Product, P2: AI Infrastructure & Data, P3: AI Application.",
+    "phase_2": "Giai đoạn 2 (03 tuần): Đào sâu theo định hướng chuyên môn (P1, P2 hoặc P3).",
+    "phase_3": "Giai đoạn 3 (06 tuần): Thực chiến tại doanh nghiệp đối tác (VinSmartFuture, VinSOC, VinRobotics, VinMotion, VinDynamics tại Hà Nội & TP.HCM)."
+  },
+  "schedule": {
+    "location": "Trường Đại học VinUni | KĐT Vinhomes Ocean Park, Gia Lâm, Hà Nội",
+    "morning": "9:00 - 13:00: Học lý thuyết kết hợp thực hành có hướng dẫn",
+    "afternoon": "14:00 - 18:00: Thực hành lab / coding",
+    "evening_and_weekend": "Phát triển dự án nhóm (khoảng 3 học viên/nhóm), chọn đề bài thực tế với sự hỗ trợ 24/7 qua Discord, Zoom và GitHub"
+  },
+  "evaluation": [
+    "1. Điểm bài thực hành labs hàng ngày (tuần 1-6)",
+    "2. Điểm quá trình và kết quả dự án #build (tuần 1-6)",
+    "3. Điểm thi giữa kỳ (ở tuần thứ 6)",
+    "4. Điểm quá trình thực chiến tại doanh nghiệp (tuần 7-12)",
+    "5. Điểm chuyên cần và thái độ"
+  ],
+  "rules": {
+    "attendance": "Nghỉ tối đa 04 buổi (sáng/chiều) trong toàn bộ thời gian học tại VinUni. Không được nghỉ 02 buổi liên tiếp trong cùng 1 tuần. Nghỉ vượt quá phải được Giám đốc phê duyệt trước.",
+    "deferral": "Chương trình KHÔNG áp dụng chính sách bảo lưu thông thường. Chỉ xem xét các trường hợp khẩn cấp / bất khả kháng qua đề xuất bằng văn bản.",
+    "completion": "Đạt điểm tổng kết từ Pass trở lên, hoàn thành đủ thành phần đánh giá bắt buộc, tham gia đủ thời lượng, không vi phạm đạo đức / kỷ luật.",
+    "stipend": "Được tài trợ 100% học phí và trợ cấp 8 triệu đồng/tháng. Nghĩa vụ bồi hoàn toàn bộ nếu tự ý nghỉ học, rút khỏi chương trình hoặc vi phạm nghiêm trọng kỷ luật / bảo mật."
+  },
+  "facilities": [
+    "Wi-Fi tốc độ cao riêng cho học viên AI.",
+    "Phòng học C401 (sức chứa 236 người, 33 bàn tròn, 202 ghế, 6 máy chiếu), E402 & E403 (sức chứa 96-233 người).",
+    "Mã học viên & Thẻ cứng ra vào khuôn viên, phòng lab, thư viện.",
+    "Dịch vụ ăn uống, Canteen, Highlands Coffee, Fresh Garden.",
+    "Khu vực đỗ xe & Trạm sạc xe điện (máy điện, ô tô điện) miễn phí."
+  ],
+  "faq": [
+    {
+      "q": "Chương trình tập trung vào lĩnh vực nào?",
+      "a": "Bao gồm 03 hướng: AI Business and Product, AI and Data Infrastructure, AI Applications."
+    },
+    {
+      "q": "Chương trình dạy trực tiếp hay online?",
+      "a": "Học viên học trực tiếp toàn thời gian theo kế hoạch của BTC tại VinUni và doanh nghiệp."
+    },
+    {
+      "q": "Quy trình xin nghỉ phép như thế nào?",
+      "a": "Thông báo trước với BTC/mentor, nêu rõ lý do và thời gian vắng mặt, phải được xác nhận đồng ý trước khi nghỉ."
+    },
+    {
+      "q": "Sinh viên năm 3, 4 còn lịch học trường có tham gia được không?",
+      "a": "Có thể tham gia nếu sắp xếp được thời gian cam kết gần như toàn thời gian trong suốt 12 tuần."
+    },
+    {
+      "q": "Có thể vừa đi làm vừa tham gia không?",
+      "a": "Không khuyến khích. Chương trình yêu cầu mức độ cam kết cao tương đương một công việc toàn thời gian."
+    },
+    {
+      "q": "Cấu hình laptop khuyến nghị?",
+      "a": "CPU Intel i7 / Apple M2+, RAM tối thiểu 16GB, SSD 256GB+, OS Windows/macOS/Linux, kết nối mạng ổn định."
+    }
+  ]
+}
