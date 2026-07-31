@@ -69,6 +69,7 @@ export function useDiscordChat(selectedChannelId: string) {
         },
         content: data.text || 'Chào bạn! Trợ lý Kute luôn sẵn sàng hỗ trợ các thành viên AI20K.',
         timestamp: getCurrentTimeFormatted(),
+        embeds: data.embeds,
       };
 
       setChannelMessages((prev) => ({
@@ -115,6 +116,7 @@ export function useDiscordChat(selectedChannelId: string) {
         },
         content: data.text || `Đã thực hiện thành công lệnh /${commandName}!`,
         timestamp: getCurrentTimeFormatted(),
+        embeds: data.embeds,
       };
 
       setChannelMessages((prev) => ({
